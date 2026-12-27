@@ -1,0 +1,130 @@
+{
+  "publisher": "Redfolio",
+  "canonicalUrl": "https://yearofthefiregoat.com/2027-calendar",
+  "yearPillar": "Ding Wei (丁未)",
+  "liChun2027Utc": "2027-02-04 01:46:15 UTC",
+  "liChun2028Utc": "2028-02-04 07:31:10 UTC",
+  "lunarNewYear2027": "2027-02-06",
+  "months": [
+    {
+      "index": 1,
+      "pillarCn": "壬寅",
+      "pillarPinyin": "Ren Yin",
+      "startUtcIso": "2027-02-04T01:46:15.513Z",
+      "solarTermEn": "Start of Spring",
+      "solarTermCn": "立春",
+      "longitudeDeg": 315,
+      "season": "Spring"
+    },
+    {
+      "index": 2,
+      "pillarCn": "癸卯",
+      "pillarPinyin": "Gui Mao",
+      "startUtcIso": "2027-03-05T19:39:30.022Z",
+      "solarTermEn": "Awakening of Insects",
+      "solarTermCn": "惊蛰",
+      "longitudeDeg": 345,
+      "season": "Spring"
+    },
+    {
+      "index": 3,
+      "pillarCn": "甲辰",
+      "pillarPinyin": "Jia Chen",
+      "startUtcIso": "2027-04-05T00:17:27.057Z",
+      "solarTermEn": "Pure Brightness",
+      "solarTermCn": "清明",
+      "longitudeDeg": 15,
+      "season": "Spring"
+    },
+    {
+      "index": 4,
+      "pillarCn": "乙巳",
+      "pillarPinyin": "Yi Si",
+      "startUtcIso": "2027-05-05T17:25:08.688Z",
+      "solarTermEn": "Start of Summer",
+      "solarTermCn": "立夏",
+      "longitudeDeg": 45,
+      "season": "Summer"
+    },
+    {
+      "index": 5,
+      "pillarCn": "丙午",
+      "pillarPinyin": "Bing Wu",
+      "startUtcIso": "2027-06-05T21:25:47.598Z",
+      "solarTermEn": "Grain in Ear",
+      "solarTermCn": "芒种",
+      "longitudeDeg": 75,
+      "season": "Summer"
+    },
+    {
+      "index": 6,
+      "pillarCn": "丁未",
+      "pillarPinyin": "Ding Wei",
+      "startUtcIso": "2027-07-07T07:37:03.302Z",
+      "solarTermEn": "Minor Heat",
+      "solarTermCn": "小暑",
+      "longitudeDeg": 105,
+      "season": "Summer"
+    },
+    {
+      "index": 7,
+      "pillarCn": "戊申",
+      "pillarPinyin": "Wu Shen",
+      "startUtcIso": "2027-08-07T17:26:44.664Z",
+      "solarTermEn": "Start of Autumn",
+      "solarTermCn": "立秋",
+      "longitudeDeg": 135,
+      "season": "Autumn"
+    },
+    {
+      "index": 8,
+      "pillarCn": "己酉",
+      "pillarPinyin": "Ji You",
+      "startUtcIso": "2027-09-07T20:28:25.893Z",
+      "solarTermEn": "White Dew",
+      "solarTermCn": "白露",
+      "longitudeDeg": 165,
+      "season": "Autumn"
+    },
+    {
+      "index": 9,
+      "pillarCn": "庚戌",
+      "pillarPinyin": "Geng Xu",
+      "startUtcIso": "2027-10-08T12:17:05.433Z",
+      "solarTermEn": "Cold Dew",
+      "solarTermCn": "寒露",
+      "longitudeDeg": 195,
+      "season": "Autumn"
+    },
+    {
+      "index": 10,
+      "pillarCn": "辛亥",
+      "pillarPinyin": "Xin Hai",
+      "startUtcIso": "2027-11-07T15:38:35.366Z",
+      "solarTermEn": "Start of Winter",
+      "solarTermCn": "立冬",
+      "longitudeDeg": 225,
+      "season": "Winter"
+    },
+    {
+      "index": 11,
+      "pillarCn": "壬子",
+      "pillarPinyin": "Ren Zi",
+      "startUtcIso": "2027-12-07T08:37:40.055Z",
+      "solarTermEn": "Major Snow",
+      "solarTermCn": "大雪",
+      "longitudeDeg": 255,
+      "season": "Winter"
+    },
+    {
+      "index": 12,
+      "pillarCn": "癸丑",
+      "pillarPinyin": "Gui Chou",
+      "startUtcIso": "2028-01-05T19:54:35.755Z",
+      "solarTermEn": "Minor Cold",
+      "solarTermCn": "小寒",
+      "longitudeDeg": 285,
+      "season": "Winter"
+    }
+  ]
+}

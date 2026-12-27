@@ -1,0 +1,80 @@
+{
+  "publisher": "Redfolio",
+  "canonicalUrl": "https://yearofthefiregoat.com/methodology",
+  "model": "Truncated VSOP87D heliocentric series + FK5 equinox + Meeus Ch. 22 nutation + radius-dependent aberration (-20.4898\"/R) + IERS ΔT",
+  "precisionBoundSeconds": 20,
+  "checkpoints": [
+    {
+      "term": "Li Chun 1984 (Start of Spring)",
+      "lon": 315,
+      "engineUtc": "1984-02-04 15:18:46 UTC",
+      "pmoUtc": "1984-02-04 15:18:44 UTC",
+      "pmoSource": "PMO Almanac (23:18:44 CST)",
+      "deltaSec": 2.6,
+      "deltaDisplay": "+2.6s"
+    },
+    {
+      "term": "Li Chun 1990 (Start of Spring)",
+      "lon": 315,
+      "engineUtc": "1990-02-04 02:14:01 UTC",
+      "pmoUtc": "1990-02-04 02:14:01 UTC",
+      "pmoSource": "PMO Almanac (10:14:01 CST)",
+      "deltaSec": 0.4,
+      "deltaDisplay": "+0.4s"
+    },
+    {
+      "term": "Li Chun 2000 (Start of Spring)",
+      "lon": 315,
+      "engineUtc": "2000-02-04 12:40:23 UTC",
+      "pmoUtc": "2000-02-04 12:40:24 UTC",
+      "pmoSource": "PMO Almanac (20:40:24 CST)",
+      "deltaSec": -1,
+      "deltaDisplay": "-1.0s"
+    },
+    {
+      "term": "Li Chun 2026 (Bing Wu Opening)",
+      "lon": 315,
+      "engineUtc": "2026-02-03 20:02:05 UTC",
+      "pmoUtc": "2026-02-03 20:01:51 UTC",
+      "pmoSource": "PMO Almanac (04:01:51 CST)",
+      "deltaSec": 14.4,
+      "deltaDisplay": "+14.4s"
+    },
+    {
+      "term": "Li Chun 2027 (Ding Wei Opening)",
+      "lon": 315,
+      "engineUtc": "2027-02-04 01:46:15 UTC",
+      "pmoUtc": "2027-02-04 01:46:18 UTC",
+      "pmoSource": "PMO Almanac (09:46:18 CST)",
+      "deltaSec": -2.5,
+      "deltaDisplay": "-2.5s"
+    },
+    {
+      "term": "Li Xia 2027 (Start of Summer)",
+      "lon": 45,
+      "engineUtc": "2027-05-05 17:25:08 UTC",
+      "pmoUtc": "2027-05-05 17:25:08 UTC",
+      "pmoSource": "PMO Almanac (01:25:08 CST)",
+      "deltaSec": 0.7,
+      "deltaDisplay": "+0.7s"
+    },
+    {
+      "term": "Han Lu 2027 (Cold Dew)",
+      "lon": 195,
+      "engineUtc": "2027-10-08 12:17:05 UTC",
+      "pmoUtc": "2027-10-08 12:16:46 UTC",
+      "pmoSource": "PMO Almanac (20:16:46 CST)",
+      "deltaSec": 19.4,
+      "deltaDisplay": "+19.4s"
+    },
+    {
+      "term": "Li Chun 2028 (Wu Shen Opening)",
+      "lon": 315,
+      "engineUtc": "2028-02-04 07:31:10 UTC",
+      "pmoUtc": "2028-02-04 07:30:53 UTC",
+      "pmoSource": "PMO Almanac (15:30:53 CST)",
+      "deltaSec": 17.8,
+      "deltaDisplay": "+17.8s"
+    }
+  ]
+}

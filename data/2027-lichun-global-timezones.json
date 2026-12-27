@@ -1,0 +1,80 @@
+{
+  "publisher": "Redfolio",
+  "canonicalUrl": "https://yearofthefiregoat.com/2027-calendar",
+  "apparentSolarLongitudeDeg": 315,
+  "liChun2027Utc": "2027-02-04 01:46:15 UTC",
+  "cutoffs": [
+    {
+      "region": "Coordinated Universal Time",
+      "tz": "UTC",
+      "abbr": "UTC",
+      "note": "Reference astronomical meridian",
+      "localDate": "2027-02-04",
+      "localTime": "01:46:15",
+      "localStamp": "2027-02-04 01:46:15"
+    },
+    {
+      "region": "Beijing / Singapore / Hong Kong",
+      "tz": "Asia/Shanghai",
+      "abbr": "CST / SGT / HKT (UTC+8)",
+      "note": "Standard Chinese almanac clock (Feb 4 morning)",
+      "localDate": "2027-02-04",
+      "localTime": "09:46:15",
+      "localStamp": "2027-02-04 09:46:15"
+    },
+    {
+      "region": "Tokyo / Seoul",
+      "tz": "Asia/Tokyo",
+      "abbr": "JST / KST (UTC+9)",
+      "note": "Feb 4 late morning",
+      "localDate": "2027-02-04",
+      "localTime": "10:46:15",
+      "localStamp": "2027-02-04 10:46:15"
+    },
+    {
+      "region": "Sydney / Melbourne",
+      "tz": "Australia/Sydney",
+      "abbr": "AEDT (UTC+11)",
+      "note": "Feb 4 midday (Southern summer DST)",
+      "localDate": "2027-02-04",
+      "localTime": "12:46:15",
+      "localStamp": "2027-02-04 12:46:15"
+    },
+    {
+      "region": "London / Dublin",
+      "tz": "Europe/London",
+      "abbr": "GMT (UTC+0)",
+      "note": "Feb 4 just after midnight",
+      "localDate": "2027-02-04",
+      "localTime": "01:46:15",
+      "localStamp": "2027-02-04 01:46:15"
+    },
+    {
+      "region": "Paris / Berlin / Zurich",
+      "tz": "Europe/Paris",
+      "abbr": "CET (UTC+1)",
+      "note": "Feb 4 early morning",
+      "localDate": "2027-02-04",
+      "localTime": "02:46:15",
+      "localStamp": "2027-02-04 02:46:15"
+    },
+    {
+      "region": "New York / Toronto",
+      "tz": "America/New_York",
+      "abbr": "EST (UTC-5)",
+      "note": "Feb 3 evening (previous civil calendar date)",
+      "localDate": "2027-02-03",
+      "localTime": "20:46:15",
+      "localStamp": "2027-02-03 20:46:15"
+    },
+    {
+      "region": "Los Angeles / Vancouver",
+      "tz": "America/Los_Angeles",
+      "abbr": "PST (UTC-8)",
+      "note": "Feb 3 late afternoon (previous civil calendar date)",
+      "localDate": "2027-02-03",
+      "localTime": "17:46:15",
+      "localStamp": "2027-02-03 17:46:15"
+    }
+  ]
+}
